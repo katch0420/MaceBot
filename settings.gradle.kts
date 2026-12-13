@@ -43,7 +43,7 @@ stonecutter {
         // since 26.2.1 is a later patch of the same 26.2 line and having both would mean
         // two separate folders targeting overlapping versions. If you actually want "26.2"
         // on its own (not merged with 26.2.1's range), tell me and I'll split them back out.
-        versions("26.1.2", "26.2")
+        versions("26.1.2", "26.2", "26.3")
 
         // NOTE: double check this grouping is what you meant — I inferred the ranges from
         // the flat list you gave (26.1, 26.1.1, 26.1.2, 26.2, 26.2.1) by following the same
@@ -51,7 +51,7 @@ stonecutter {
         // as 5 separate standalone folders instead of 2 grouped ranges, let me know and I'll
         // split them out with versions("26.1", "26.1.1", "26.1.2", "26.2", "26.2.1") instead.
 
-        vcsVersion = "26.2" // change this if you'd rather diff against the oldest version instead
+        vcsVersion = "26.3"
     }
 }
 
